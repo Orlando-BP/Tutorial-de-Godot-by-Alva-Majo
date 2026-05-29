@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cj0sk1tdxrehv"]
+
+[ext_resource type="SpriteFrames" uid="uid://dvuac1bd07kfj" path="res://escenas/Personaje/sprite_frame_personaje.tres" id="1_o8mn4"]
+[ext_resource type="Script" uid="uid://jlysw4cxoj4h" path="res://escenas/Personaje/personaje.gd" id="1_qny06"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qny06"]
+size = Vector2(14, 16)
+
+[node name="Personaje" type="CharacterBody2D" unique_id=1422817170]
+script = ExtResource("1_qny06")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=488254035]
+position = Vector2(0, -1)
+shape = SubResource("RectangleShape2D_qny06")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1926912606]
+texture_filter = 1
+sprite_frames = ExtResource("1_o8mn4")
+animation = &"idle"
